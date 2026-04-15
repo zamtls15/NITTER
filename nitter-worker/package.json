@@ -1,0 +1,13 @@
+{
+  "name": "nitter-worker",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "start": "wrangler dev",
+    "publish": "wrangler publish"
+  },
+  "devDependencies": {
+    "@cloudflare/wrangler": "^3.0.0"
+  }
+}

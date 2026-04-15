@@ -1,0 +1,21 @@
+name = "nitter-aggregator"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# Cron schedule - runs every 5 minutes
+[triggers]
+crons = ["*/5 * * * *"]
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "nitter-db"
+database_id = "YOUR_DATABASE_ID"
+
+# Environment variables (optional)
+[vars]
+NITTER_PROXY = "https://rss-proxy.chaserice.workers.dev"
+
+# Production settings
+[env.production]
+routes = [{ pattern = "nitter.yourdomain.com", custom_domain = true }]
